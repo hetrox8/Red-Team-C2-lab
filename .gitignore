@@ -1,0 +1,3 @@
+# Server key and certificate secrets
+server.key
+server.crt
