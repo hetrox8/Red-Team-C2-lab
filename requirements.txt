@@ -1,0 +1,9 @@
+cryptography>=3.4
+asyncio
+requests
+psutil
+pyinstaller
+cryptography>=3.4
+asyncio
+requests
+psutil
